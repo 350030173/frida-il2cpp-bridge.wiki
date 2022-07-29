@@ -1,11 +1,29 @@
 Initialization
 
-`import "frida-il2cpp-bridge";`
+`var packageName = "com.dreamotion.ronin"
+function fopen()
+{
+	var fopen_addr =  Module.findExportByName(null, "fopen");
+	console.log("fopen_addr:",fopen_addr);
+	Interceptor.attach(fopen_addr,
+	{
+		onEnter: function (args)
+		{
+ 			
+			if (this.context.x0.readCString().endsWith("base.apk"))
+			{
+				console.log("file name:" + args[0].readCString());
+				  //Memory.writeUtf8String(this.context.x0, "/data/data/" + packageName + "/mhc_file");//读取的文件名改掉，这样同一个调用的地方只会hook一次
+                 //var newstr = this.context.x0.writeUtf8String("/data/data/com.bycodec.project_drift/base.apk");//替换字符串的也可以这样写
+			}
+		},
+		onLeave: function (retval)
+		{
 
-`Il2Cpp.perform(() => {`
-    `// code here`
-    `console.log(Il2Cpp.unityVersion);`
-`});`
+		}
+	});
+
+}`
 
 You import the global Il2Cpp object in the following way.
 Before executing any Il2Cpp operation, the caller thread should be attached to the application domain; after the execution, it should be detached. I said "should" because it's not mandatory, however you can bump into some abort or access violation errors if you skip this step.
