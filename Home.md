@@ -1,10 +1,12 @@
 Initialization
-`import "frida-il2cpp-bridge";
 
-Il2Cpp.perform(() => {
-    // code here
-    console.log(Il2Cpp.unityVersion);
-});`
+`import "frida-il2cpp-bridge";`
+
+`Il2Cpp.perform(() => {`
+    `// code here`
+    `console.log(Il2Cpp.unityVersion);`
+`});`
+
 You import the global Il2Cpp object in the following way.
 Before executing any Il2Cpp operation, the caller thread should be attached to the application domain; after the execution, it should be detached. I said "should" because it's not mandatory, however you can bump into some abort or access violation errors if you skip this step.
 You can ensure this behavior wrapping your code inside a Il2Cpp.perform function - this wrapper also ensures any initialization process has finished. Given so, this function is asynchronous because it may need to wait for Il2Cpp module to load and initialize (il2cpp_init).
