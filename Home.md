@@ -13,17 +13,17 @@ You can ensure this behavior wrapping your code inside a Il2Cpp.perform function
 
 Dumping
 import "frida-il2cpp-bridge";
+****
+___`Il2Cpp.perform(() => {`___
+    ___`// it will use default directory path and file name: /<default_path>/<default_name>.cs`___
+    ___`Il2Cpp.dump();`___
 
-Il2Cpp.perform(() => {
-    // it will use default directory path and file name: /<default_path>/<default_name>.cs
-    Il2Cpp.dump();
+    ___`// the file name is overridden: /<default_path>/custom_file_name.cs`___
+    ___`Il2Cpp.dump("custom_file_name");`___
 
-    // the file name is overridden: /<default_path>/custom_file_name.cs
-    Il2Cpp.dump("custom_file_name");
-
-    // the file name and directory path are overridden: /i/can/write/to/this/path/custom_file_name.cs
-    Il2Cpp.dump("custom_file_name", "/i/can/write/to/this/path");
-});
+    ___`// the file name and directory path are overridden: /i/can/write/to/this/path/custom_file_name.cs`___
+    ___`Il2Cpp.dump("custom_file_name", "/i/can/write/to/this/path");`___
+___`});`___
 This operation may require a directory path (e.g. a place where the application can write to) and a file name. If not provided, the code will just guess them; however it's not guaranteed to succeed.
 
 class Mono.DataConverter.PackContext : System.Object
