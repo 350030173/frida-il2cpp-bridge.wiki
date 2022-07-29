@@ -1,6 +1,7 @@
 Initialization
 
-`var packageName = "com.dreamotion.ronin"
+```
+var packageName = "com.dreamotion.ronin"
 function fopen()
 {
 	var fopen_addr =  Module.findExportByName(null, "fopen");
@@ -23,7 +24,8 @@ function fopen()
 		}
 	});
 
-}`
+}
+```
 
 You import the global Il2Cpp object in the following way.
 Before executing any Il2Cpp operation, the caller thread should be attached to the application domain; after the execution, it should be detached. I said "should" because it's not mandatory, however you can bump into some abort or access violation errors if you skip this step.
