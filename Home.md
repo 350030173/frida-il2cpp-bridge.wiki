@@ -1,22 +1,3 @@
-Snippets
-vfsfitvnm edited this page on 15 Feb · [6 revisions](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets/_history)
- Pages 4
-Find a page…
-[Home](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki)
-[Installation](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Installation)
-[Miscellaneous](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Miscellaneous)
-[Snippets](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets)
-[Initialization](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#initialization)
-[Dumping](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#dumping)
-[Tracing](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#tracing)
-[Heap scanning](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#heap-scanning)
-[Generics handling](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#generics-handling)
-[Methods](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#methods)
-[Invocation](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#invocation)
-[Replacement & Interception](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#replacement--interception)
-[Overloading](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Snippets#overloading)
-Clone this wiki locally
-https://github.com/vfsfitvnm/frida-il2cpp-bridge.wiki.git
 Initialization
 import "frida-il2cpp-bridge";
 
